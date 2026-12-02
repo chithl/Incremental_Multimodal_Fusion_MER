@@ -1,0 +1,19 @@
+# Library versions of the runs reported in the paper (Kaggle GPU notebooks, tested with Python 3.13),
+# copied from run_meta.library_versions of the result files. Other dependencies
+# (sentence-transformers, peft, imbalanced-learn, ...) were not recorded and are left unpinned.
+numpy==2.1.3
+scipy==1.16.3
+scikit-learn==1.6.1
+librosa==0.11.0
+tensorflow==2.21.0
+torch==2.11.0   # the runs used the CUDA 13.0 build (2.11.0+cu130)
+transformers==5.20.2
+sentence-transformers
+peft
+imbalanced-learn
+pandas
+matplotlib
+seaborn
+pretty-midi
+soundfile
+tqdm

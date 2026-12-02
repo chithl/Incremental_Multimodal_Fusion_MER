@@ -1,0 +1,10 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# data (copyrighted, not redistributed) and outputs
+mer/data/
+mer/outputs/
+results/
+downloads/
