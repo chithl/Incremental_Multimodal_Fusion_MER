@@ -92,6 +92,16 @@ GPU session. Run one group per session (or several sessions in parallel from dif
 
 G1 alone is enough for the research questions RQ1-RQ3. A Kaggle T4 or P100 has 16 GB, enough for every group.
 
+### With the notebook
+
+`kaggle_full_run.ipynb` does all of this session by session. Import it into Kaggle, attach the inputs (the code if it
+is not cloned, the dataset, and the output of earlier sessions to resume or for G7), set `JOBS` (e.g. `['G1']`) and
+`TAG` in Cell 1, then *Save Version → Save & Run All (Commit)*. It arranges and checks the data (and GloVe when E6
+is in `JOBS`), merges the earlier outputs, runs each configuration of `JOBS` in its own process, stops the running
+configuration before the 12-hour limit so that the output is saved, and writes a session log
+(`session_<TAG>_<time>.json`) and one log file per configuration to `results/runs/`. The cells below are the
+minimal manual version of one session.
+
 ### A session
 
 Create a notebook with *Accelerator* GPU T4 (*None* for G7), *Internet* on, inputs: the code (if not cloned) and the

@@ -112,7 +112,7 @@ configuration runs end to end with the right shapes and protocol.
 
 `98_smoke_test.py --real <data dir>` runs the same 24 configurations on a 120-clip subset of the real data with the
 real pretrained models (GPU and Internet needed), to check the real loading paths. On Kaggle,
-`kaggle_quick_test.ipynb` runs the unit tests, the smoke test and, optionally, the real-data checks; `KAGGLE.md` explains how to run every experiment there, group by group.
+`kaggle_quick_test.ipynb` runs the unit tests, the smoke test and, optionally, the real-data checks; `kaggle_full_run.ipynb` runs every experiment there, group by group, as explained in `KAGGLE.md`.
 
 Pretrained models are loaded without fallback: if MERT, CLAP, music2vec, Sentence-BERT or the VGGish checkpoint
 cannot be loaded, the run stops instead of silently switching to another model.
